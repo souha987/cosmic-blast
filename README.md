@@ -4,7 +4,7 @@ Jeu d'arcade spatial **Space Invaders** complet développé avec **Spring Boot 3
 
 ## 🎬 Démo vidéo
 
-https://github.com/souha987/cosmic-blast/raw/main/docs/demo.mp4
+https://github.com/user-attachments/assets/947552cd-3881-475a-a2d1-0073d52c915f
 
 *(Fichier local : [`docs/demo.mp4`](docs/demo.mp4))*
 
