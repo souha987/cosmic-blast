@@ -1,5 +1,7 @@
 # 🚀 COSMIC BLAST — Space Invaders Spring Boot Edition
 
+[![Cosmic Blast CI](https://github.com/souha987/cosmic-blast/actions/workflows/ci.yml/badge.svg)](https://github.com/souha987/cosmic-blast/actions/workflows/ci.yml)
+
 Jeu d'arcade spatial **Space Invaders** complet développé avec **Spring Boot 3.2**, **Java 17**, **Thymeleaf**, **Spring Data JPA** et un moteur **HTML5 Canvas 2D + Web Audio API**.
 
 ## 🎬 Démo vidéo
